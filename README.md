@@ -13,7 +13,7 @@
 
 - 📫 How to reach me **kunalkawale62@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1ffuRN_xzOtLOgcJiXVLXDFmxnlzWp_gR/view?usp=sharing](https://drive.google.com/file/d/1ffuRN_xzOtLOgcJiXVLXDFmxnlzWp_gR/view?usp=sharing)
+- 📄 Know about my experiences  https://drive.google.com/file/d/1rJIedi-mMSzerwFC74vZtFEZYjUkoEW-/view?usp=sharing
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">

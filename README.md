@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **Ethical hacking, penetration testing, vulnerability assessment, threat detection, SIEM monitoring, and network security**
 
-- 📫 How to reach me **ainshuk2@gmail.com**
+- 📫 How to reach me **kunalkawale62@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1ffuRN_xzOtLOgcJiXVLXDFmxnlzWp_gR/view?usp=sharing](https://drive.google.com/file/d/1ffuRN_xzOtLOgcJiXVLXDFmxnlzWp_gR/view?usp=sharing)
 
